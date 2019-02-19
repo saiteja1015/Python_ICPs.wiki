@@ -42,5 +42,18 @@ Implementing the SVM model with RBF kernel on the same dataset and observe the r
 * For our dataset, the accuracy of both models is same.
 
 ### CODE SNIPPETS
+![](https://github.com/saiteja1015/Python_ICPs/blob/master/ICP%204/Screenshots/icp4_task1.PNG)
 
+![](https://github.com/saiteja1015/Python_ICPs/blob/master/ICP%204/Screenshots/icp4_task2.PNG)
 
+![](https://github.com/saiteja1015/Python_ICPs/blob/master/ICP%204/Screenshots/icp4_task3.PNG)
+
+### RESULTS:
+### Task 1
+![](https://github.com/saiteja1015/Python_ICPs/blob/master/ICP%204/Screenshots/icp4_result%201.PNG)
+
+### Task 2
+![](https://github.com/saiteja1015/Python_ICPs/blob/master/ICP%204/Screenshots/icp4_result2.PNG)
+
+### Task 3
+![](https://github.com/saiteja1015/Python_ICPs/blob/master/ICP%204/Screenshots/icp4_result3.PNG)
