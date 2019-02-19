@@ -16,5 +16,31 @@ Implementing the Naïve Bayes method using scikit-learn library.
 * We will divide the data set into two parts: Training Data and Test Data. We will train our model using the training data and then test it on the test data.
 * After the model is tested on the test data, we find the accuracy of the model.
 
+### Question 2
+Implementing the the linear SVM method using scikit-learn library and compare its accuracy with the previous model.
+
+### APPROACH:
+* For implementing the Linear SVM model, we use the iris data set given in https://umkc.box.com/s/pm3cebmhxpnczi6h87k2lwwiwdvtxyk8
+* We will divide the data set into two parts: Training Data and Test Data. We will train our model using the training data and then test it on the test data.
+* After the model is tested on the test data, we find the accuracy of the model.
+* After that we compare the results of both the models.
+
+### CONCLUSION:
+* The accuracy of naive bayes is 0.95 whereas the accuracy of SVM model is 0.9666667.
+* This means SVM model has a better accuracy than naive bayes for our data set.
+
+### Question 3
+Implementing the SVM model with RBF kernel on the same dataset and observe the results.
+
+### APPROACH:
+* Here we will use two models SVM-linear model and SVM with RBF kernel model using the iris data set given in https://umkc.box.com/s/pm3cebmhxpnczi6h87k2lwwiwdvtxyk8
+* We will divide the data set into two parts: Training Data and Test Data. We will train our models using the training data and then test it on the test data.
+* After the models are tested on the test data, we find the accuracy of the models.
+* After that we compare the results of both the models.
+
+### CONCLUSION:
+* For our dataset, the accuracy of both models is same.
+
+### CODE SNIPPETS
 
 
